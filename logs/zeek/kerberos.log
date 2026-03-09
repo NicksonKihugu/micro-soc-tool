@@ -1,0 +1,20 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	kerberos
+#open	2026-03-07-12-46-57
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	request_type	client	service	success	error_msg	from	till	cipher	forwardable	renewable	client_cert_subject	client_cert_fuid	server_cert_subject	server_cert_fuid
+#types	time	string	addr	port	addr	port	string	string	string	bool	string	time	time	string	bool	bool	string	string	string	string
+1769555064.099509	Cy1tFU34UYBInEpQqd	10.1.21.58	50757	10.1.21.2	88	AS	gwyatt/WIN11OFFICE	krbtgt/WIN11OFFICE	F	KDC_ERR_PREAUTH_REQUIRED	-	4.124486885e+09	-	T	T	-	-	-	-
+1769555064.106583	CUu1ts433Gfjk1Pldg	10.1.21.58	50758	10.1.21.2	88	AS	gwyatt/WIN11OFFICE	krbtgt/WIN11OFFICE.COM	T	-	-	4.124486885e+09	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1769555064.109992	Cj6ilQ3c9yCHmmDQv2	10.1.21.58	50759	10.1.21.2	88	TGS	gwyatt/WIN11OFFICE.COM	host/desktop-es9f3ml.win11office.com	T	-	-	4.124486885e+09	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1769555064.268226	C9mfQo3Q1DoVlZoRh	10.1.21.58	50763	10.1.21.2	88	TGS	gwyatt/WIN11OFFICE.COM	LDAP/WIN-LU4L24X3UB7.win11office.com/win11office.com	T	-	-	4.124486885e+09	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1769555064.268311	CFkUvm2hQtgt36jYpf	10.1.21.58	50764	10.1.21.2	88	TGS	gwyatt/WIN11OFFICE.COM	cifs/WIN-LU4L24X3UB7.win11office.com	T	-	-	4.124486885e+09	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1769555064.271414	C8igbx3v9hyest3h62	10.1.21.58	50765	10.1.21.2	88	TGS	gwyatt/WIN11OFFICE.COM	krbtgt/WIN11OFFICE.COM	T	-	-	4.124486885e+09	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1769555064.442008	CfRLea492I1Stq4tkh	10.1.21.58	50769	10.1.21.2	88	TGS	gwyatt/WIN11OFFICE.COM	cifs/WIN-LU4L24X3UB7	T	-	-	4.124486885e+09	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1769555064.272943	C4G0ME3m5TSVvOIgKa	10.1.21.58	50761	10.1.21.2	445	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+1769555172.721157	C5WnH5KIhtjO6vgtb	10.1.21.58	61840	10.1.21.2	445	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+1769555365.745282	C4HblSaseIwTsneS2	10.1.21.58	61844	10.1.21.2	88	TGS	gwyatt/WIN11OFFICE.COM	ldap/win-lu4l24x3ub7.win11office.com	T	-	-	4.124486885e+09	aes256-cts-hmac-sha1-96	T	T	-	-	-	-
+1769555064.444215	CO62zz1C3whbYfRuC3	10.1.21.58	50768	10.1.21.2	445	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+#close	2026-03-07-12-46-59

@@ -1,0 +1,682 @@
+[
+    {
+        "threat_type": "large_transfer",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check destination IP",
+            "Investigate possible data exfiltration",
+            "Review host activity"
+        ]
+    },
+    {
+        "threat_type": "large_transfer",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check destination IP",
+            "Investigate possible data exfiltration",
+            "Review host activity"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    },
+    {
+        "threat_type": "suspicious_dns",
+        "tier": "Tier 2",
+        "source_ip": "10.1.21.58",
+        "response_steps": [
+            "Check domain reputation",
+            "Investigate host for malware",
+            "Block domain if confirmed malicious"
+        ]
+    }
+]
